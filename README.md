@@ -1,7 +1,7 @@
 ```ts
 const profile = {
   personal: {
-    name: "LoMoCat",
+    name: "LomoCat",
     username: "LoMoCatAp",
   },
 
