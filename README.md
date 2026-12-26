@@ -6,7 +6,7 @@ const profile = {
   },
 
   skills: {
-    languages: ["ArkTS", "TypeScript", "Java", "Kotlin", "Python", "C++"],
+    languages: ["ArkTS", "TypeScript", "Java", "Python", "C++"],
     frameworks: ["Electron", "Vue"],
     platforms: ["HarmonyOS"],
   },
